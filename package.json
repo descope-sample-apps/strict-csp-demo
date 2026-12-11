@@ -20,5 +20,5 @@
     "@types/react-dom": "^19",
     "typescript": "^7.0.0"
   },
-  "packageManager": "pnpm@10.34.5+sha512.a4ee05f2f73658255bd6a89859c065a45c28a57daefae2c893a168ee2b73168c37b91e83e57ea67654ad03f03031746430e8bce38e362e042605fb8abc80192e"
+  "packageManager": "pnpm@12.28.0+sha512.1dbe73bc3b975a92803cb58b5e65e761ac22e60990e6bc5b5d89b73df616eec74aaee5f83290ddd628fec2988fe869fbfb88117f68a2c86c5d125bdab7321369"
 }
